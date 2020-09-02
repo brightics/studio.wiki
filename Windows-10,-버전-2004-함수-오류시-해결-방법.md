@@ -1,4 +1,11 @@
-*SVD, ANOVA 관련 윈도 10, 버전 2004상에서 numpy 관련 버그 패치입니다.*
+### 윈도우 버전 확인 방법
+윈도키+R => winver 
+- Windows 10, 버전 2004 라고 적혀있으면 대상이다. 
+
+![](https://user-images.githubusercontent.com/442477/91782991-adb78d00-ec39-11ea-8f44-e3e9c4ca4508.png)
+
+
+*SVD, ANOVA 관련 윈도 10, 버전 2004상에서 numpy 관련 버그 패치다.*
 - 참고이슈: https://github.com/numpy/numpy/issues/16744
 
 ## Brightics Python Process 중지 
