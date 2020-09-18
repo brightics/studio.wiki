@@ -1,10 +1,3 @@
-### 패치버전 릴리스 
-
-https://github.com/brightics/studio/releases 
-
-위 파일을 받으면 직접 패치를 안해도 됩니다. 
-
-
 ### 윈도우 버전 확인 방법
 윈도키+R => winver 
 - Windows 10, 버전 2004 라고 적혀있으면 대상이다. 
