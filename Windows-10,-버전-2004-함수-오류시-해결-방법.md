@@ -14,11 +14,11 @@
 ## 관련 패키지 다운로드 받기 
 아래 5개 패키지 다운로드 한다.
 
-- https://download.lfd.uci.edu/pythonlibs/w3jqiv8s/numpy-1.18.5+mkl-cp36-cp36m-win_amd64.whl
-- https://download.lfd.uci.edu/pythonlibs/w3jqiv8s/scipy-1.5.2-cp36-cp36m-win_amd64.whl
-- https://download.lfd.uci.edu/pythonlibs/w3jqiv8s/numexpr-2.7.2-cp36-cp36m-win_amd64.whl
-- https://download.lfd.uci.edu/pythonlibs/w3jqiv8s/patsy-0.5.1-py2.py3-none-any.whl
-- https://download.lfd.uci.edu/pythonlibs/w3jqiv8s/statsmodels-0.12.0-cp36-cp36m-win_amd64.whl
+- https://download.lfd.uci.edu/pythonlibs/x2tqcw5k/numpy-1.18.5+mkl-cp36-cp36m-win_amd64.whl
+- https://download.lfd.uci.edu/pythonlibs/x2tqcw5k/scipy-1.5.2-cp36-cp36m-win_amd64.whl
+- https://download.lfd.uci.edu/pythonlibs/x2tqcw5k/numexpr-2.7.2-cp36-cp36m-win_amd64.whl
+- https://download.lfd.uci.edu/pythonlibs/x2tqcw5k/patsy-0.5.1-py2.py3-none-any.whl
+- https://download.lfd.uci.edu/pythonlibs/x2tqcw5k/statsmodels-0.12.0-cp36-cp36m-win_amd64.whl
 
 ## 패치 방법
 
