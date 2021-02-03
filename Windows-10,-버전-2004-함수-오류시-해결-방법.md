@@ -1,5 +1,5 @@
-윈도 10 [KB4598291] 업데이트를 하면 됩니다. 
-(https://support.microsoft.com/en-us/topic/february-2-2021-kb4598291-os-builds-19041-789-and-19042-789-preview-6a766199-a4f1-616e-1f5c-58bdc3ca5e3b?ui=en-us&rs=en-us&ad=us).
+윈도 10 [KB4598291](https://support.microsoft.com/en-us/topic/february-2-2021-kb4598291-os-builds-19041-789-and-19042-789-preview-6a766199-a4f1-616e-1f5c-58bdc3ca5e3b?ui=en-us&rs=en-us&ad=us) 업데이트를 하면 됩니다. 
+.
 
 관련:
 https://github.com/numpy/numpy/issues/16744 
