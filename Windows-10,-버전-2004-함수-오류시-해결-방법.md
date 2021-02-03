@@ -1,3 +1,11 @@
+윈도 10 [KB4598291] 업데이트를 하면 됩니다. 
+(https://support.microsoft.com/en-us/topic/february-2-2021-kb4598291-os-builds-19041-789-and-19042-789-preview-6a766199-a4f1-616e-1f5c-58bdc3ca5e3b?ui=en-us&rs=en-us&ad=us).
+
+관련:
+https://github.com/numpy/numpy/issues/16744 
+
+------------------------ 
+
 ### 윈도우 버전 확인 방법
 윈도키+R => winver 
 - Windows 10, 버전 2004 라고 적혀있으면 대상이다. 
